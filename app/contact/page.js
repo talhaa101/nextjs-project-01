@@ -12,7 +12,7 @@ const Contact = () => {
       </div>
 
       <div className="grid md:grid-cols-2 gap-12">
-        <div className="bg-white rounded-lg border-gray-200 shadow-md border p-8">
+        <div className="bg-gray-100 rounded-lg border-gray-200 shadow-md border p-8">
           <h2 className="text-2xl font-semibold text-gray-900 mb-6">
             Send us a message
           </h2>

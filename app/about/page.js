@@ -24,7 +24,7 @@ const AboutPage = () => {
     </div>
 
      <div className="grid md:grid-cols-2 gap-8 mb-8">
-          <div className="bg-white rounded-lg shadow-sm border p-6 border-gray-200">
+          <div className="bg-purple-100 rounded-lg shadow-sm border p-6 border-gray-200">
             <h3 className="text-xl font-semibold text-gray-900 mb-3">Our Mission</h3>
             <p className="text-gray-600">
               To make web development simple, accessible, and enjoyable for developers of all skill levels while
@@ -32,11 +32,11 @@ const AboutPage = () => {
             </p>
           </div>
 
-          <div className="bg-white rounded-lg shadow-sm border p-6 border-gray-200">
+          <div className="bg-purple-100 rounded-lg shadow-sm border p-6 border-gray-200">
             <h3 className="text-xl font-semibold text-gray-900 mb-3">Our Vision</h3>
             <p className="text-gray-600">
               A world where anyone can create beautiful, functional websites without getting overwhelmed by complex
-              tools and frameworks.
+              tools and frameworks. high-quality web development should be within reach for everyone, regardless of their background or experience.
             </p>
           </div>
         </div>
